@@ -32,5 +32,6 @@ defbce on
 mousetrack on
 
 escape ^||
+# this changes "action" key to 'option+c' (by default it is control+a)
 bindkey "^[c" command
 ```
