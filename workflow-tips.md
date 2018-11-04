@@ -7,6 +7,10 @@ To run a node-based experiment on the server (assuming you're already logged in)
 5. run `node app.js` to launch the experiment
 6. if your experiment is using a mongo database, open a new screen window (see below) and run `node store.js`
 
+Picking ports
+=============
+
+The only ports on `rxdhawkins.me` that are publicly accessible to run experiments are 8880 - 8889; the others are blocked by a firewall. If you try to launch on a port and get an error saying the port is already in use, that either means you have an instance of your experiment already running on that port (maybe in another screen window) or someone else is running their experiment on that port, in which case you should pick another one. let me know if all 10 ports are unavailable.
 
 GNU Screen
 ==========
