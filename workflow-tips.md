@@ -1,3 +1,13 @@
+To run a node-based experiment on the server (assuming you're already logged in):
+
+1. start a screen session (see below)
+2. clone the repo of the experiment you want to run
+3. use `cd` to navigate to the `experiments` folder containing `app.js` and `package.json`
+4. run `npm install` to make sure you have the dependencies
+5. run `node app.js` to launch the experiment
+6. if your experiment is using a mongo database, open a new screen window (see below) and run `node store.js`
+
+
 GNU Screen
 ==========
 
